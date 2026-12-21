@@ -73,6 +73,7 @@ See **[CloakPlugins](https://github.com/WisdomGardenInc/CloakPlugins/blob/master
      "APP_IDENTITY_USER_AGENT": "YourAppName/HarmonyOS",
      "IS_DEBUG": false,
      "WEB_VIEW_USE_APP_PERMISSION": true,
+     "WEB_VIEW_META_VIEWPORT_ENABLED": true,
      "APP_USE_REAL_HOST_RESOURCE": false
    }
    ```
@@ -85,6 +86,7 @@ See **[CloakPlugins](https://github.com/WisdomGardenInc/CloakPlugins/blob/master
    | `APP_IDENTITY_USER_AGENT` | `string` | `"Cloak/HarmonyOS"` | App identifier appended to the WebView User-Agent, such as `"YourAppName/HarmonyOS"`. |
    | `IS_DEBUG` | `boolean` | `false` | Set to `true` to enable WebView debugging and debug-level logging. |
    | `WEB_VIEW_USE_APP_PERMISSION` | `boolean` | `true` | When `true`, WebView geolocation and other permission requests proceed directly to authorization. When `false`, Cloak shows a confirmation dialog first. |
+   | `WEB_VIEW_META_VIEWPORT_ENABLED` | `boolean` | `true` | Controls whether WebView honors the HTML viewport meta tag. Set to `false` to disable. Explicitly enabled by default, including when the User-Agent lacks `Mobile`; this may change existing tablet layouts. |
    | `APP_USE_REAL_HOST_RESOURCE` | `boolean` | `false` | When `true`, the WebView requests resources from `APP_HOST`. When `false`, Cloak tries to load them from the bundled `APP_FOLDER`. |
 
 

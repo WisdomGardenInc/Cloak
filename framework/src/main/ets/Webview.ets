@@ -133,6 +133,7 @@ export default struct CloakWebview {
         controller: this.webviewController,
         renderMode: RenderMode.ASYNC_RENDER
       })
+        .metaViewport(Config.WEB_VIEW_META_VIEWPORT_ENABLED)
         .layoutMode(WebLayoutMode.NONE)
         .overScrollMode(OverScrollMode.NEVER)
         .nestedScroll({

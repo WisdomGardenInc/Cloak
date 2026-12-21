@@ -2,6 +2,10 @@
 
 # Changelog
 
+## 1.0.10 (2026-12-21)
+- Added `WEB_VIEW_META_VIEWPORT_ENABLED`, defaulting to `true`, to explicitly honor the H5 viewport meta tag for tablet portrait and landscape layouts. This default may change existing page layouts; set it to `false` in `config.json` to disable
+
+
 ## 1.0.9 (2026-11-24)
 - Added `App.openAppGallery()` to open the current app's listing in AppGallery. The promise rejects with a readable error message if the launch fails
 - Open external HTTP(S) links clicked in the WebView through the system browser while preserving the current page. Set the optional `APP_ALLOW_NAVIGATION` option to keep specific hosts in the WebView

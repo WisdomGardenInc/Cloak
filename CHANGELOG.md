@@ -2,6 +2,10 @@
 
 # 更新日志
 
+## 1.0.10 (2026-12-21)
+- 新增 `WEB_VIEW_META_VIEWPORT_ENABLED` 配置，默认 `true`，让 WebView 显式遵循 H5 的 viewport meta 标签，改善平板横竖屏适配。此默认行为可能改变现有页面布局；需要关闭时，在 `config.json` 中设为 `false`
+
+
 ## 1.0.9 (2026-11-24)
 - App 插件新增 `openAppGallery()`，可打开当前应用的 AppGallery 详情页，调用失败时 Promise 会被拒绝，并附带可读的错误消息
 - 点击站外 HTTP(S) 链接时，可交给系统浏览器打开并保留原页面。使用可选配置 `APP_ALLOW_NAVIGATION` 让指定域名留在 WebView

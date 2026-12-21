@@ -99,6 +99,7 @@
      "APP_IDENTITY_USER_AGENT": "YourAppName/HarmonyOS",
      "IS_DEBUG": false,
      "WEB_VIEW_USE_APP_PERMISSION": true,
+     "WEB_VIEW_META_VIEWPORT_ENABLED": true,
      "APP_USE_REAL_HOST_RESOURCE": false
    }
    ```
@@ -111,6 +112,7 @@
    | `APP_IDENTITY_USER_AGENT` | `string` | `"Cloak/HarmonyOS"` | 附加到 WebView User-Agent 的应用标识，例如 `"YourAppName/HarmonyOS"`。 |
    | `IS_DEBUG` | `boolean` | `false` | 设为 `true` 时启用 WebView 调试和调试级日志。 |
    | `WEB_VIEW_USE_APP_PERMISSION` | `boolean` | `true` | 设为 `true` 时，WebView 的定位及其他权限请求直接走授权流程。设为 `false` 时，Cloak 先显示确认弹窗。 |
+   | `WEB_VIEW_META_VIEWPORT_ENABLED` | `boolean` | `true` | 是否让 WebView 遵循 HTML 的 viewport meta 标签。可设为 `false` 关闭。默认显式开启，包括 User-Agent 不含 `Mobile` 的情况；可能改变现有平板页面的布局。 |
    | `APP_USE_REAL_HOST_RESOURCE` | `boolean` | `false` | 设为 `true` 时，由 WebView 向 `APP_HOST` 请求资源。设为 `false` 时，Cloak 尝试从本地 `APP_FOLDER` 加载。 |
 
 
